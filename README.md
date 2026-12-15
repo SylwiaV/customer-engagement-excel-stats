@@ -1,4 +1,5 @@
 # Customer Engagement: Did Gamification Make Users Learn More? (Excel, Statistical Tests)
+Contact: [LinkedIn](https://pl.linkedin.com/in/sylwiavogel)
 
 ## Business question
 After an e-learning platform introduced gamification features (XP, leaderboard, streaks), did users spend more time watching courses — and was the change the same for paying and free users?
